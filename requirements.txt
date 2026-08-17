@@ -1,9 +1,0 @@
-pandas
-numpy
-plotly
-scikit-learn
-sentence-transformers
-streamlit
-seaborn
-pypdf
-nltk
